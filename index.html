@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261201-projects">
-  <script src="motion.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261201-dialogs">
+  <script src="motion.js?v=20261201-dialogs" defer></script>
 </head>
 <body id="inicio">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -53,7 +53,7 @@
       </div>
       <div class="about-description">
         <p>Desarrollo sitios web y aplicaciones con interfaces claras y fáciles de usar. Me enfoco en entender qué necesita resolver cada proyecto y convertirlo en una herramienta que simplifique el trabajo.</p>
-        <p>En este portafolio presento proyectos de desarrollo web y software, desde sitios de servicios digitales hasta AtlasFX, un editor de video multipista para web y escritorio.</p>
+        <p>En este portafolio presento proyectos de desarrollo web y software, desde sitios de servicios digitales hasta AtlasFX, una aplicación de edición audiovisual para web y escritorio.</p>
       </div>
       <div class="about-skills">
         <h3 class="eyebrow">Lenguajes y tecnologías</h3>
@@ -74,57 +74,57 @@
       </header>
       <div class="project-grid">
         <article class="project featured" data-reveal>
-          <a class="project-link" href="demos/atlasfx/index.html" target="_blank" rel="noopener" aria-label="Probar el editor AtlasFX (abre en otra pestaña)">
+          <a class="project-link" href="#atlasfx-details" aria-haspopup="dialog" aria-controls="atlasfx-details" aria-label="Ver proyecto AtlasFX">
             <div class="project-image atlas">
               <img src="assets/atlasfx.jpg" width="1903" height="974" loading="lazy" alt="AtlasFX: biblioteca de medios, visor de video, línea de tiempo y ajustes de color">
-              <span class="image-action">Probar editor <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span>
+              <span class="image-action">Ver proyecto</span>
             </div>
             <div class="project-info">
               <div>
                 <p class="eyebrow project-meta">01 / VIDEO · WEB Y WINDOWS</p>
                 <h3>AtlasFX</h3>
-                <p>Editor de video multipista con títulos editables en el visor, encuadres para redes, estilos de cine, Chroma key y mezcla de audio. Incluye proyectos locales y una versión portátil para Windows.</p>
+                <p>Aplicación de edición audiovisual para crear videos, trabajar el sonido y dar forma al estilo visual de cada proyecto.</p>
               </div>
               <span class="circle project-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span>
             </div>
           </a>
-          <div class="project-details"><h4>Ficha técnica</h4><dl><div><dt>Lenguajes</dt><dd>TypeScript, JavaScript, HTML y CSS</dd></div><div><dt>Tecnologías</dt><dd>React 18, Zustand y Electron</dd></div><div><dt>Herramientas</dt><dd>Vite, pnpm, Turborepo y Vitest</dd></div><div><dt>Recursos</dt><dd>Canvas 2D, Web Audio e IndexedDB</dd></div></dl><p class="project-note">La demo funciona en el navegador. La generación local de subtítulos y la exportación con FFmpeg requieren la versión de escritorio y sus herramientas adicionales.</p><nav class="project-actions" aria-label="Enlaces de AtlasFX"><a href="demos/atlasfx/index.html" target="_blank" rel="noopener">Probar editor web<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://santiagomoran709.github.io/atlasfx-web/" target="_blank" rel="noopener">Ver sitio de AtlasFX<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://github.com/SantiagoMoran709/AtlasFX/releases/latest" target="_blank" rel="noopener">Descargar para Windows<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://github.com/SantiagoMoran709/AtlasFX" target="_blank" rel="noopener">Código fuente<span class="sr-only"> (abre en otra pestaña)</span></a></nav></div>
+          <dialog class="project-dialog" id="atlasfx-details" aria-labelledby="atlasfx-title"><div class="dialog-content"><header class="dialog-header"><p class="eyebrow">ACERCA DEL PROYECTO</p><button class="dialog-close" type="button" aria-label="Cerrar información de AtlasFX">Cerrar <span aria-hidden="true">×</span></button></header><h2 id="atlasfx-title">AtlasFX</h2><p class="dialog-description">AtlasFX reúne montaje de video, edición de audio, títulos, subtítulos y herramientas de color en un mismo espacio de trabajo. Permite combinar videos, imágenes y sonido, adaptar el encuadre para redes sociales y exportar el resultado desde el navegador o su aplicación para Windows.</p><div class="project-details"><h3>Lenguajes y herramientas</h3><dl><div><dt>Lenguajes</dt><dd>TypeScript, JavaScript, HTML y CSS</dd></div><div><dt>Tecnologías</dt><dd>React 18, Zustand y Electron</dd></div><div><dt>Herramientas</dt><dd>Vite, pnpm, Turborepo y Vitest</dd></div><div><dt>Recursos</dt><dd>Canvas 2D, Web Audio e IndexedDB</dd></div></dl><nav class="project-actions" aria-label="Enlaces de AtlasFX"><a href="demos/atlasfx/index.html" target="_blank" rel="noopener">Probar editor web<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://santiagomoran709.github.io/atlasfx-web/" target="_blank" rel="noopener">Ver sitio de AtlasFX<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://github.com/SantiagoMoran709/AtlasFX/releases/latest" target="_blank" rel="noopener">Descargar para Windows<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://github.com/SantiagoMoran709/AtlasFX" target="_blank" rel="noopener">Código fuente<span class="sr-only"> (abre en otra pestaña)</span></a></nav></div></div></dialog>
         </article>
 
         <article class="project" data-reveal>
-          <a class="project-link" href="https://santiagomoran709.github.io/nexora/" target="_blank" rel="noopener" aria-label="Abrir el sitio de Nexora (abre en otra pestaña)">
+          <a class="project-link" href="#nexora-details" aria-haspopup="dialog" aria-controls="nexora-details" aria-label="Ver proyecto Nexora">
             <div class="project-image nexora">
               <img src="assets/nexora.jpg" width="1440" height="860" loading="lazy" alt="Portada de Nexora con el titular «De la idea a lo digital»">
-              <span class="image-action">Abrir sitio <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span>
+              <span class="image-action">Ver proyecto</span>
             </div>
             <div class="project-info">
               <div>
                 <p class="eyebrow project-meta">02 / SITIO WEB · ESTUDIO DIGITAL</p>
                 <h3>Nexora</h3>
-                <p>Sitio de un estudio de desarrollo con menú móvil, animaciones accesibles y demos conceptuales. El formulario prepara un resumen del proyecto que se puede copiar para compartir.</p>
+                <p>Sitio de un estudio de desarrollo que presenta soluciones web, software y automatización para empresas.</p>
               </div>
               <span class="circle project-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span>
             </div>
           </a>
-          <div class="project-details"><h4>Ficha técnica</h4><dl><div><dt>Lenguajes</dt><dd>HTML, CSS y JavaScript</dd></div><div><dt>Tecnologías</dt><dd>APIs nativas del navegador</dd></div><div><dt>Herramientas</dt><dd>Git, GitHub y GitHub Pages</dd></div><div><dt>Recursos</dt><dd>IntersectionObserver, Clipboard API y diálogos nativos</dd></div></dl><p class="project-note">Las demos son conceptuales. El formulario genera el resumen en el navegador.</p><nav class="project-actions" aria-label="Enlaces de Nexora"><a href="https://santiagomoran709.github.io/nexora/" target="_blank" rel="noopener">Visitar Nexora<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://github.com/SantiagoMoran709/nexora" target="_blank" rel="noopener">Código fuente<span class="sr-only"> (abre en otra pestaña)</span></a></nav></div>
+          <dialog class="project-dialog" id="nexora-details" aria-labelledby="nexora-title"><div class="dialog-content"><header class="dialog-header"><p class="eyebrow">ACERCA DEL PROYECTO</p><button class="dialog-close" type="button" aria-label="Cerrar información de Nexora">Cerrar <span aria-hidden="true">×</span></button></header><h2 id="nexora-title">Nexora</h2><p class="dialog-description">Nexora presenta los servicios de un estudio de desarrollo digital: sitios web, tiendas en línea, software y automatización. Organiza su propuesta en servicios y ejemplos de interfaces, y guía al visitante para definir las necesidades de su proyecto.</p><div class="project-details"><h3>Lenguajes y herramientas</h3><dl><div><dt>Lenguajes</dt><dd>HTML, CSS y JavaScript</dd></div><div><dt>Tecnologías</dt><dd>APIs nativas del navegador</dd></div><div><dt>Herramientas</dt><dd>Git, GitHub y GitHub Pages</dd></div><div><dt>Recursos</dt><dd>IntersectionObserver, Clipboard API y diálogos nativos</dd></div></dl><nav class="project-actions" aria-label="Enlaces de Nexora"><a href="https://santiagomoran709.github.io/nexora/" target="_blank" rel="noopener">Visitar Nexora<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://github.com/SantiagoMoran709/nexora" target="_blank" rel="noopener">Código fuente<span class="sr-only"> (abre en otra pestaña)</span></a></nav></div></div></dialog>
         </article>
 
         <article class="project" data-reveal>
-          <a class="project-link" href="https://santiagomoran709.github.io/one-code-web/" target="_blank" rel="noopener" aria-label="Abrir el sitio de One Code (abre en otra pestaña)">
+          <a class="project-link" href="#one-code-details" aria-haspopup="dialog" aria-controls="one-code-details" aria-label="Ver proyecto ONE CODE">
             <div class="project-image one-code">
               <img src="assets/one-code-redesign.png" width="1440" height="1000" loading="lazy" alt="Nuevo diseño de ONE CODE en blanco y negro con el monograma OC y el titular «Tu negocio. Su siguiente versión»">
-              <span class="image-action">Abrir sitio <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span>
+              <span class="image-action">Ver proyecto</span>
             </div>
             <div class="project-info">
               <div>
                 <p class="eyebrow project-meta">03 / SITIO WEB · SERVICIOS DIGITALES</p>
                 <h3>ONE CODE</h3>
-                <p>Sitio de un estudio digital en Guatemala con identidad OC animada, selección interactiva de servicios y presentación de proyectos, incluida la demo Café Estudio. Genera un resumen de proyecto descargable.</p>
+                <p>Sitio de un estudio digital en Guatemala que conecta identidad de marca, diseño web y soluciones para negocios.</p>
               </div>
               <span class="circle project-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span>
             </div>
           </a>
-          <div class="project-details"><h4>Ficha técnica</h4><dl><div><dt>Lenguajes</dt><dd>HTML, CSS y JavaScript</dd></div><div><dt>Tecnologías</dt><dd>APIs nativas del navegador</dd></div><div><dt>Herramientas</dt><dd>Git, GitHub y GitHub Pages</dd></div><div><dt>Recursos</dt><dd>Diseño adaptable, animaciones CSS y descarga de archivos</dd></div></dl><p class="project-note">El sitio principal usa tecnologías nativas. Café Estudio es una demo independiente hecha con React y Vite; el formulario de ONE CODE genera un resumen local.</p><nav class="project-actions" aria-label="Enlaces de ONE CODE"><a href="https://santiagomoran709.github.io/one-code-web/" target="_blank" rel="noopener">Visitar ONE CODE<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://github.com/SantiagoMoran709/one-code-web" target="_blank" rel="noopener">Código fuente<span class="sr-only"> (abre en otra pestaña)</span></a></nav></div>
+          <dialog class="project-dialog" id="one-code-details" aria-labelledby="one-code-title"><div class="dialog-content"><header class="dialog-header"><p class="eyebrow">ACERCA DEL PROYECTO</p><button class="dialog-close" type="button" aria-label="Cerrar información de ONE CODE">Cerrar <span aria-hidden="true">×</span></button></header><h2 id="one-code-title">ONE CODE</h2><p class="dialog-description">ONE CODE presenta servicios de diseño y desarrollo para negocios en Guatemala. Su identidad visual en blanco y negro acompaña un recorrido por los servicios, el proceso de trabajo y los proyectos del estudio, con una selección interactiva que ayuda al visitante a plantear su propuesta.</p><div class="project-details"><h3>Lenguajes y herramientas</h3><dl><div><dt>Lenguajes</dt><dd>HTML, CSS y JavaScript</dd></div><div><dt>Tecnologías</dt><dd>APIs nativas del navegador</dd></div><div><dt>Herramientas</dt><dd>Git, GitHub y GitHub Pages</dd></div><div><dt>Recursos</dt><dd>Diseño adaptable, animaciones CSS y descarga de archivos</dd></div></dl><nav class="project-actions" aria-label="Enlaces de ONE CODE"><a href="https://santiagomoran709.github.io/one-code-web/" target="_blank" rel="noopener">Visitar ONE CODE<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://github.com/SantiagoMoran709/one-code-web" target="_blank" rel="noopener">Código fuente<span class="sr-only"> (abre en otra pestaña)</span></a></nav></div></div></dialog>
         </article>
       </div>
     </section>

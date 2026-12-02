@@ -14,3 +14,5 @@ ONE CODE enlaza a su versión actual en GitHub Pages, con una captura del redise
 ## Actualización del portafolio
 
 Los tres proyectos incluyen lenguajes, tecnologías, herramientas, recursos y enlaces al código. AtlasFX también enlaza a su sitio y a la descarga de Windows. La demo web se compiló desde SantiagoMoran709/AtlasFX, commit `9bebecb8df07e413425fea7d79915ba6f72bd77f`, con `pnpm --filter @corte/web build`. Las funciones exclusivas de escritorio se indican junto a la demo.
+
+Al pulsar cada tarjeta se abre una ventana con la descripción, la ficha técnica y sus enlaces. Se puede cerrar con el botón Cerrar, Escape o pulsando fuera de la ventana.
