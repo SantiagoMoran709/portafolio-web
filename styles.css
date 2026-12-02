@@ -170,3 +170,6 @@ html:has(.project-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
 .project-dialog[open]{animation:dialog-in .2s ease-out}
 @keyframes dialog-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @media(max-width:620px){.dialog-header .eyebrow{font-size:.75rem}.project-dialog{max-height:calc(100dvh - 24px)}.dialog-content{padding:24px}}
+
+.tech-symbol{display:grid;place-items:center;min-height:18px;font:700 .8rem/1 var(--mono);color:var(--accent)}
+.database-list{grid-template-columns:repeat(2,minmax(0,1fr))}
