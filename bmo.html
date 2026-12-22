@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es-GT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ebebeb">
+  <meta name="description" content="BMO, asistente personal de IA local desarrollado por Santiago Morán. Android, Python y Ollama.">
+  <title>BMO | Santiago Morán</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="bmo.css">
+  <script src="bmo.js" defer></script>
+</head>
+<body class="bmo-page">
+  <header class="bmo-top bmo-wrap">
+    <a class="bmo-brand" href="index.html">Santiago Morán</a>
+    <a class="bmo-back" href="index.html#proyectos">← Volver a proyectos</a>
+  </header>
+  <main class="bmo-wrap bmo-main">
+    <section class="bmo-intro" aria-labelledby="bmo-title">
+      <div>
+        <p class="bmo-eyebrow">PROYECTO PERSONAL / IA LOCAL</p>
+        <h1 id="bmo-title">BMO.</h1>
+        <p class="bmo-tagline">Un compañero digital, sin depender de la nube.</p>
+        <p class="bmo-stack">Android + Windows · Python · Ollama</p>
+      </div>
+      <a href="https://github.com/SantiagoMoran709/BMO" class="bmo-cta" target="_blank" rel="noopener">Ver código en GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+    <figure class="bmo-cover">
+      <img src="assets/bmo/reloj.webp" width="2340" height="1080" alt="BMO sonriendo junto al reloj local de Guatemala" fetchpriority="high">
+    </figure>
+    <section class="bmo-details" aria-label="Descripción técnica">
+      <div>
+        <h2>Cómo funciona</h2>
+        <ol class="bmo-flow">
+          <li><img src="assets/bmo/android.svg" alt="" width="40" height="40"><span>Android</span></li>
+          <li><img src="assets/bmo/usb.svg" alt="" width="40" height="40"><span>USB / ADB</span></li>
+          <li><img src="assets/tech/python.svg" alt="" width="40" height="40"><span>Python</span></li>
+          <li><img src="assets/bmo/ollama.svg" alt="" width="40" height="40"><span>Ollama</span></li>
+        </ol>
+      </div>
+      <div class="bmo-challenge">
+        <h2>El reto</h2>
+        <p>Crear un asistente de IA con personalidad que funcione en mi equipo, procesando las conversaciones de forma local sin depender de servicios en la nube.</p>
+      </div>
+    </section>
+    <section class="bmo-gallery" aria-label="Galería de funciones y expresiones de BMO" aria-roledescription="carrusel">
+      <div class="bmo-carousel">
+        <button class="bmo-arrow bmo-prev" type="button" aria-label="Imagen anterior"><span aria-hidden="true">‹</span></button>
+        <div class="bmo-viewport" tabindex="0" aria-label="Imágenes de BMO; usá las flechas del teclado para recorrerlas">
+          <div class="bmo-track">
+            <figure class="bmo-slide" aria-label="Modo programación"><img src="assets/bmo/programacion.webp" width="1846" height="852" alt="Vista ilustrativa de BMO pensativo en modo programación"></figure>
+            <figure class="bmo-slide" aria-label="Monitoreo del equipo"><img src="assets/bmo/monitoreo.webp" width="2340" height="1080" alt="BMO curioso mostrando uso de CPU, GPU, RAM, batería y almacenamiento"></figure>
+            <figure class="bmo-slide" aria-label="Modo estudio"><img src="assets/bmo/estudio.webp" width="2340" height="1080" alt="BMO concentrado junto al temporizador de estudio de 25 minutos"></figure>
+            <figure class="bmo-slide" aria-label="Modo música"><img src="assets/bmo/musica.webp" width="1846" height="852" alt="Vista ilustrativa de BMO cantando mientras reproduce música"></figure>
+            <figure class="bmo-slide" aria-label="Interfaz por voz"><img src="assets/bmo/voz.webp" width="2340" height="1080" alt="BMO con expresión sorprendida y fondo verde en modo de interacción por voz"></figure>
+          </div>
+        </div>
+        <button class="bmo-arrow bmo-next" type="button" aria-label="Imagen siguiente"><span aria-hidden="true">›</span></button>
+      </div>
+      <div class="bmo-dots" role="group" aria-label="Seleccionar imagen"></div>
+      <p class="bmo-gallery-note">Capturas de la interfaz y vistas ilustrativas de sus expresiones.</p>
+      <p class="sr-only bmo-status" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>
