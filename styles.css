@@ -210,3 +210,7 @@ html:has(.project-dialog[open]){overflow:hidden;scrollbar-gutter:stable}
 .project-actions a:first-child{background:#30352a;color:#fff;border-color:#30352a}
 .project-actions a:first-child:hover{background:#535c45}
 @media(max-width:620px){.skills-list{grid-template-columns:repeat(3,minmax(0,1fr))}.database-list{grid-template-columns:repeat(2,minmax(0,1fr))}.dialog-cover{padding:7px;margin-bottom:22px}.project-dialog .project-details dl{grid-template-columns:1fr}.dialog-header{gap:10px}.project-dialog .project-details h3{margin-bottom:14px}}
+
+/* First row: two equally sized project covers. */
+.project-image.atlas,.project-image.bmo{aspect-ratio:2/1}
+.project-image.atlas img,.project-image.bmo img{height:100%;object-fit:contain}

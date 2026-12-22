@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261201-visual">
+  <link rel="stylesheet" href="styles.css?v=20261222-bmo">
   <script src="motion.js?v=20261201-dialogs" defer></script>
 </head>
 <body id="inicio">
@@ -82,7 +82,7 @@
         <p>Sitios web y software que podés abrir y probar.</p>
       </header>
       <div class="project-grid">
-        <article class="project featured" data-reveal>
+        <article class="project" data-reveal>
           <a class="project-link" href="#atlasfx-details" aria-haspopup="dialog" aria-controls="atlasfx-details" aria-label="Ver proyecto AtlasFX">
             <div class="project-image atlas">
               <img src="assets/atlasfx.jpg" width="1903" height="974" loading="lazy" alt="AtlasFX: biblioteca de medios, visor de video, línea de tiempo y ajustes de color">
@@ -101,6 +101,49 @@
         </article>
 
         <article class="project" data-reveal>
+          <a class="project-link" href="#bmo-details" aria-haspopup="dialog" aria-controls="bmo-details" aria-label="Ver proyecto BMO">
+            <div class="project-image bmo">
+              <img src="assets/bmo/reloj.webp" width="2340" height="1080" loading="lazy" alt="BMO: compañero digital con un rostro animado y un reloj local">
+              <span class="image-action">Ver proyecto</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <p class="eyebrow project-meta">02 / ASISTENTE PERSONAL · IA LOCAL</p>
+                <h3>BMO</h3>
+                <p>Un compañero digital que combina una interfaz expresiva en Android con asistencia por voz, monitoreo y modos de concentración desde Windows.</p>
+              </div>
+              <span class="circle project-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span>
+            </div>
+          </a>
+          <dialog class="project-dialog" id="bmo-details" aria-labelledby="bmo-dialog-title">
+            <div class="dialog-content">
+              <header class="dialog-header">
+                <p class="eyebrow">SOFTWARE / IA LOCAL</p>
+                <button class="dialog-close" type="button" aria-label="Cerrar información de BMO">Cerrar <span aria-hidden="true">×</span></button>
+              </header>
+              <div class="dialog-cover"><img src="assets/bmo/reloj.webp" alt="Interfaz de BMO con rostro animado y reloj local" loading="lazy"></div>
+              <h2 id="bmo-dialog-title">BMO</h2>
+              <p class="dialog-section-label">El proyecto</p>
+              <p class="dialog-description">BMO es un prototipo de asistente personal que conecta un teléfono Android con una computadora Windows por USB. Integra conversación por voz con un modelo de IA local, expresiones animadas, reloj, monitoreo del equipo, un temporizador de estudio, modo programación y reproducción de música contextual.</p>
+              <div class="project-details">
+                <h3>Lenguajes y herramientas</h3>
+                <dl>
+                  <div><dt>Lenguajes</dt><dd><span class="tech-tag">Java</span><span class="tech-tag">Python</span></dd></div>
+                  <div><dt>Tecnologías</dt><dd><span class="tech-tag">Android SDK</span><span class="tech-tag">Ollama / Qwen2.5</span></dd></div>
+                  <div><dt>Herramientas</dt><dd><span class="tech-tag">Android Studio</span><span class="tech-tag">Gradle</span><span class="tech-tag">ADB</span></dd></div>
+                  <div><dt>Recursos</dt><dd><span class="tech-tag">Canvas Android</span><span class="tech-tag">Vosk local</span><span class="tech-tag">Integración multimedia Windows</span></dd></div>
+                </dl>
+                <nav class="project-actions" aria-label="Enlaces de BMO">
+                  <a href="bmo.html">Ver presentación completa</a>
+                  <a href="https://github.com/SantiagoMoran709/BMO" target="_blank" rel="noopener">Código fuente<span class="sr-only"> (abre en otra pestaña)</span></a>
+                  <a href="https://github.com/SantiagoMoran709/BMO/blob/main/INSTALACION.md" target="_blank" rel="noopener">Guía de instalación<span class="sr-only"> (abre en otra pestaña)</span></a>
+                </nav>
+              </div>
+            </div>
+          </dialog>
+        </article>
+
+        <article class="project" data-reveal>
           <a class="project-link" href="#nexora-details" aria-haspopup="dialog" aria-controls="nexora-details" aria-label="Ver proyecto Nexora">
             <div class="project-image nexora">
               <img src="assets/nexora.jpg" width="1440" height="860" loading="lazy" alt="Portada de Nexora con el titular «De la idea a lo digital»">
@@ -108,7 +151,7 @@
             </div>
             <div class="project-info">
               <div>
-                <p class="eyebrow project-meta">02 / SITIO WEB · ESTUDIO DIGITAL</p>
+                <p class="eyebrow project-meta">03 / SITIO WEB · ESTUDIO DIGITAL</p>
                 <h3>Nexora</h3>
                 <p>Sitio de un estudio de desarrollo que presenta soluciones web, software y automatización para empresas.</p>
               </div>
@@ -126,7 +169,7 @@
             </div>
             <div class="project-info">
               <div>
-                <p class="eyebrow project-meta">03 / SITIO WEB · SERVICIOS DIGITALES</p>
+                <p class="eyebrow project-meta">04 / SITIO WEB · SERVICIOS DIGITALES</p>
                 <h3>ONE CODE</h3>
                 <p>Sitio de un estudio digital en Guatemala que conecta identidad de marca, diseño web y soluciones para negocios.</p>
               </div>
@@ -134,22 +177,6 @@
             </div>
           </a>
           <dialog class="project-dialog" id="one-code-details" aria-labelledby="one-code-title"><div class="dialog-content"><header class="dialog-header"><p class="eyebrow">DISEÑO WEB / ESTUDIO DIGITAL</p><button class="dialog-close" type="button" aria-label="Cerrar información de ONE CODE">Cerrar <span aria-hidden="true">×</span></button></header><div class="dialog-cover"><img src="assets/one-code-redesign.png" alt="ONE CODE: identidad y sitio web" loading="lazy"></div><h2 id="one-code-title">ONE CODE</h2><p class="dialog-section-label">El proyecto</p><p class="dialog-description">ONE CODE presenta servicios de diseño y desarrollo para negocios en Guatemala. Su identidad visual en blanco y negro acompaña un recorrido por los servicios, el proceso de trabajo y los proyectos del estudio, con una selección interactiva que ayuda al visitante a plantear su propuesta.</p><div class="project-details"><h3>Lenguajes y herramientas</h3><dl><div><dt>Lenguajes</dt><dd><span class="tech-tag">HTML</span><span class="tech-tag">CSS y JavaScript</span></dd></div><div><dt>Tecnologías</dt><dd><span class="tech-tag">APIs nativas del navegador</span></dd></div><div><dt>Herramientas</dt><dd><span class="tech-tag">Git</span><span class="tech-tag">GitHub y GitHub Pages</span></dd></div><div><dt>Recursos</dt><dd><span class="tech-tag">Diseño adaptable</span><span class="tech-tag">animaciones CSS y descarga de archivos</span></dd></div></dl><nav class="project-actions" aria-label="Enlaces de ONE CODE"><a href="https://santiagomoran709.github.io/one-code-web/" target="_blank" rel="noopener">Visitar ONE CODE<span class="sr-only"> (abre en otra pestaña)</span></a><a href="https://github.com/SantiagoMoran709/one-code-web" target="_blank" rel="noopener">Código fuente<span class="sr-only"> (abre en otra pestaña)</span></a></nav></div></div></dialog>
-        </article>
-        <article class="project featured" data-reveal>
-          <a class="project-link" href="bmo.html" aria-label="Ver presentación del proyecto BMO">
-            <div class="project-image">
-              <img src="assets/bmo/reloj.webp" width="2340" height="1080" loading="lazy" alt="BMO: compañero digital con un rostro animado y un reloj local">
-              <span class="image-action">Ver proyecto</span>
-            </div>
-            <div class="project-info">
-              <div>
-                <p class="eyebrow project-meta">04 / ASISTENTE PERSONAL · IA LOCAL</p>
-                <h3>BMO</h3>
-                <p>Un compañero digital que combina una interfaz expresiva en Android con asistencia por voz, monitoreo y modos de concentración desde Windows.</p>
-              </div>
-              <span class="circle project-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span>
-            </div>
-          </a>
         </article>
       </div>
     </section>
